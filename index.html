@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ICMAM · Industrial &amp; Quant Intelligence</title>
+  <meta name="description" content="Plan de startup ICMAM + Kiilonova: de la investigación matemática a soluciones que la industria y las finanzas compran. Documento de trabajo; propuesta, no acuerdo.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="calc.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="topbar">
+  <img src="assets/logo.png" width="30" height="39" alt="Logotipo">
+  <div class="brand">ICMAM <span>Industrial &amp; Quant Intelligence</span></div>
+  <div class="status">Documento de trabajo · Propuesta, no acuerdo · Dic 2026</div>
+</header>
+
+<div class="layout">
+  <nav class="toc" aria-label="Secciones">
+    <h2>Documento</h2>
+    <ol>
+      <li><a href="#s1" data-n="01">Resumen ejecutivo</a></li>
+      <li><a href="#s2" data-n="02">Nombre y posicionamiento</a></li>
+      <li><a href="#s3" data-n="03">Tesis de inversión</a></li>
+      <li><a href="#s4" data-n="04">Problema y comprador inicial</a></li>
+      <li><a href="#s5" data-n="05">Producto y arquitectura</a></li>
+      <li><a href="#s6" data-n="06">Tres motores</a></li>
+      <li><a href="#s7" data-n="07">Aplicaciones por mercado</a></li>
+      <li><a href="#s8" data-n="08">Recorrido del fundador</a></li>
+      <li><a href="#s9" data-n="09">Roadmap de producto</a></li>
+      <li><a href="#s10" data-n="10">Modelo de negocio y precios</a></li>
+      <li><a href="#s11" data-n="11">Distribución</a></li>
+      <li><a href="#s12" data-n="12">Métricas</a></li>
+      <li><a href="#s13" data-n="13">Plan de 90 días</a></li>
+      <li><a href="#s14" data-n="14">Roles propuestos</a></li>
+      <li><a href="#s15" data-n="15">Riesgos</a></li>
+      <li><a href="#s16" data-n="16">Fundraising por hitos</a></li>
+      <li><a href="#s17" data-n="17">Demo de caso completo</a></li>
+      <li><a href="#s18" data-n="18">Preguntas de inversionista</a></li>
+      <li><a href="#s19" data-n="19">Decisiones de fundadores</a></li>
+      <li><a href="#s20" data-n="A">Supuestos y preguntas</a></li>
+    </ol>
+  </nav>
+
+<main id="contenido">
+
+  <!-- ================= HÉROE ================= -->
+  <div class="hero">
+    <div>
+      <span class="kicker">Startup propuesta · ICMAM × Kiilonova</span>
+      <h1>De la investigación matemática a soluciones que <em>la industria y las finanzas compran.</em></h1>
+      <p class="thesis">“Conectamos problemas económicos reales con el talento matemático capaz de resolverlos. Nuestros agentes de IA interpretan el problema, encuentran conocimiento y especialistas relevantes, proponen métodos, coordinan herramientas y expertos, prueban resultados y convierten soluciones verificadas en productos y servicios comerciales.”</p>
+      <div class="flowline" aria-label="Lógica de la empresa">
+        <b>Problema</b><i>→</i><b>Solución</b><i>→</i><b>Comprador</b><i>→</i><b>Resultado</b><i>→</i><b>Ingresos</b>
+      </div>
+    </div>
+    <figure class="hero-mark">
+      <img src="assets/logo.png" width="390" height="512" alt="Logotipo proporcionado por el equipo fundador">
+      <figcaption>Marca provista por el equipo · uso sujeto a acuerdo</figcaption>
+    </figure>
+  </div>
+
+  <div class="legend" role="note" aria-label="Leyenda de etiquetas">
+    <strong>Cada dato lleva su etiqueta:</strong>
+    <span><span class="t t-h">HECHO</span> verificable hoy</span>
+    <span><span class="t t-hy">HIPÓTESIS</span> por validar con compradores</span>
+    <span><span class="t t-s">SIMULACIÓN</span> cálculo sobre supuestos o datos sintéticos</span>
+    <span><span class="t t-o">OBJETIVO</span> meta, no resultado</span>
+    <span><span class="t t-r">RIESGO</span> amenaza identificada</span>
+  </div>
+
+  <!-- ================= 1 ================= -->
+  <section id="s1" aria-labelledby="h1x">
+    <span class="kicker">01 · Resumen ejecutivo</span>
+    <h2 id="h1x">Una página: qué construimos, para quién y cómo sabremos si funciona</h2>
+    <div class="grid g2">
+      <div class="card">
+        <h4>Qué es</h4>
+        <p>Una infraestructura de <strong>inteligencia matemática aplicada y transferencia tecnológica</strong> entre academia e industria. Recibe un problema de negocio, lo formula matemáticamente, encuentra métodos y especialistas, ejecuta pruebas controladas y entrega un expediente técnico-comercial verificado. <span class="t t-hy">HIPÓTESIS</span></p>
+        <p>No es una red social académica, un chatbot, un OCR ni un directorio de investigadores.</p>
+      </div>
+      <div class="card">
+        <h4>Dónde estamos hoy</h4>
+        <ul>
+          <li>Existe este documento y el repositorio <code>ICMAM</code>. <span class="t t-h">HECHO</span></li>
+          <li>No hay clientes, contratos, ingresos, pilotos ni alianzas registrados en este documento. <span class="t t-h">HECHO</span></li>
+          <li>ICMAM no ha aceptado formalmente ser socio; su denominación oficial está por confirmar. <span class="t t-h">HECHO</span></li>
+          <li>Los 13 agentes descritos son diseño, no software operativo. <span class="t t-h">HECHO</span></li>
+        </ul>
+      </div>
+      <div class="card accent">
+        <div class="head"><h4>Primer ICP recomendado (uno solo)</h4><span class="t t-hy">HIPÓTESIS</span></div>
+        <p><strong>Equipos actuariales y de riesgos de aseguradoras de daños (no vida) medianas</strong>, en un solo país a definir. ICP = perfil de cliente ideal.</p>
+        <p class="note">Por qué: necesidad recurrente de validar y documentar modelos, presupuesto existente, encaje directo con estadística, valores extremos e inferencia bayesiana, resultado medible y sin custodia ni ejecución de activos.</p>
+      </div>
+      <div class="card accent">
+        <div class="head"><h4>Primer piloto recomendado (uno solo)</h4><span class="t t-o">OBJETIVO</span></div>
+        <p><strong>Validación independiente y expediente de un modelo de frecuencia-severidad</strong> de una línea de negocio (por ejemplo, autos), 6 semanas, alcance cerrado, pagado, con revisión de un actuario designado por el cliente.</p>
+        <p class="note">Evidencia para avanzar: el cliente acepta los hallazgos, paga y firma una suscripción de monitoreo (primer ARR real).</p>
+      </div>
+    </div>
+    <div class="callout mt">
+      <p><strong>La apuesta:</strong> la ventaja no es “tener IA”. Es acumular algo difícil de copiar: conocimiento matemático estructurado, procesos de validación, relaciones institucionales autorizadas, datos con derechos claros, integraciones, experiencia de ejecución y distribución comercial. Nada de eso existe todavía; este plan dice cómo construirlo peldaño a peldaño.</p>
+    </div>
+  </section>
+
+  <!-- ================= 2 ================= -->
+  <section id="s2" aria-labelledby="h2x">
+    <span class="kicker">02 · Nombre y posicionamiento</span>
+    <h2 id="h2x">ICMAM Industrial &amp; Quant Intelligence <small>(nombre de trabajo)</small></h2>
+    <div class="grid g3">
+      <div class="card">
+        <h4>Nombre</h4>
+        <p>“ICMAM Industrial &amp; Quant Intelligence” es un <strong>nombre de trabajo</strong>. Usar “ICMAM” en la marca requiere autorización escrita de la organización y confirmar su denominación oficial. <span class="t t-r">RIESGO</span></p>
+        <p class="note">Si no hay autorización, la nueva empresa necesita marca propia; ICMAM se mencionaría solo como colaborador con acuerdo.</p>
+      </div>
+      <div class="card">
+        <h4>Posicionamiento</h4>
+        <p>Para equipos de riesgo, actuaría e ingeniería que tienen problemas cuantitativos con presupuesto, somos la infraestructura que convierte el problema en un método validado, con especialistas y evidencia, más rápido que contratar consultoría a ciegas o montar un equipo interno.</p>
+        <span class="t t-hy">HIPÓTESIS</span>
+      </div>
+      <div class="card">
+        <h4>Lo que vendemos</h4>
+        <ul>
+          <li>Control, análisis y mejor información de decisión.</li>
+          <li>Evidencia trazable: datos, supuestos, método, pruebas, límites.</li>
+          <li>Acceso gobernado a talento matemático.</li>
+        </ul>
+        <p class="note">No vendemos alfa, rentabilidad asegurada ni “IA mágica”.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 3 ================= -->
+  <section id="s3" aria-labelledby="h3x">
+    <span class="kicker">03 · Tesis de inversión</span>
+    <h2 id="h3x">Por qué esto podría ser una empresa grande, y qué tendría que ser cierto</h2>
+    <div class="grid g2">
+      <div class="card">
+        <h4>La tesis</h4>
+        <ol>
+          <li>Las empresas reguladas compran repetidamente análisis cuantitativo validado y documentado. <span class="t t-hy">HIPÓTESIS</span></li>
+          <li>El cuello de botella no es el cálculo, es encontrar la combinación correcta problema–método–especialista y producir evidencia aceptable. <span class="t t-hy">HIPÓTESIS</span></li>
+          <li>Un sistema de agentes con revisión humana puede bajar el coste y el tiempo de cada expediente frente a consultoría tradicional. <span class="t t-hy">HIPÓTESIS</span></li>
+          <li>Cada proyecto entregado enriquece el grafo de métodos, validaciones y especialistas, y abarata el siguiente. <span class="t t-hy">HIPÓTESIS</span></li>
+          <li>La validación periódica convierte proyectos en suscripciones de monitoreo: ruta a ARR. <span class="t t-hy">HIPÓTESIS</span></li>
+        </ol>
+      </div>
+      <div class="card">
+        <h4>Qué tendría que ser cierto (y cómo lo probamos)</h4>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Supuesto</th><th>Prueba</th></tr></thead>
+          <tbody>
+            <tr><td>Hay dolor con presupuesto</td><td>10–15 entrevistas a compradores; ≥3 piden propuesta</td></tr>
+            <tr><td>Pagan por un piloto</td><td>1 piloto pagado en días 46–60</td></tr>
+            <tr><td>El resultado supera la línea base</td><td>Tiempo, coste y hallazgos medidos contra su proceso actual</td></tr>
+            <tr><td>Es repetible</td><td>Un segundo comprador del mismo ICP con el mismo problema</td></tr>
+            <tr><td>Se vuelve recurrente</td><td>Conversión de piloto a suscripción de monitoreo</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4 ================= -->
+  <section id="s4" aria-labelledby="h4x">
+    <span class="kicker">04 · Problema y comprador inicial</span>
+    <h2 id="h4x">Un solo segmento primero: aseguradoras de daños medianas</h2>
+    <div class="grid g2">
+      <div class="card">
+        <h4>Problema del comprador <span class="t t-hy">HIPÓTESIS</span></h4>
+        <ul>
+          <li>Modelos de tarificación y reservas que deben validarse y documentarse periódicamente ante comités internos, auditoría y, según jurisdicción, el supervisor.</li>
+          <li>Equipos actuariales pequeños, saturados por cierre y reporting; la validación independiente se retrasa o se hace superficial.</li>
+          <li>Documentación dispersa: supuestos, versiones y pruebas en hojas de cálculo y correos.</li>
+          <li>Riesgo de cola (eventos extremos) y fraude con poca capacidad de análisis avanzado.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Comprador y usuario</h4>
+        <div class="table-wrap"><table>
+          <tbody>
+            <tr><th>Comprador económico</th><td>Director/a de riesgos (CRO) o actuario/a jefe</td></tr>
+            <tr><th>Usuario</th><td>Actuarios de tarificación y reservas; validación de modelos</td></tr>
+            <tr><th>Influenciador</th><td>Auditoría interna, cumplimiento, TI/seguridad</td></tr>
+            <tr><th>Alternativa actual</th><td>Consultoras actuariales, equipo interno, hojas de cálculo</td></tr>
+            <tr><th>Métrica de valor</th><td>Días hasta expediente aprobado; hallazgos materiales detectados; horas internas ahorradas</td></tr>
+          </tbody>
+        </table></div>
+        <p class="note mt">Todo lo anterior se confirma o se descarta en las entrevistas de los días 1–15.</p>
+      </div>
+    </div>
+    <div class="card mt">
+      <h4>Por qué este ICP y no otro</h4>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Segmento</th><th>A favor</th><th>En contra ahora</th><th>Decisión</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Aseguradoras medianas</strong></td><td>Necesidad periódica, presupuesto, encaje matemático, resultado medible</td><td>Compras lentas, acceso a datos</td><td><span class="t t-o">PRIMERO</span></td></tr>
+          <tr><td>Fondos de cobertura</td><td>Presupuesto alto, sofisticación</td><td>Esperan alfa; mercado de proveedores saturado; datos muy sensibles</td><td>Después de PMF</td></tr>
+          <tr><td>Gestoras y bancos</td><td>Necesidad de riesgo y validación</td><td>Ciclos largos, procurement pesado</td><td>Segundo ciclo de distribución</td></tr>
+          <tr><td>Activos digitales</td><td>Dolor real de riesgo y contraparte</td><td>Riesgo regulatorio y reputacional</td><td>Solo analítica y paper trading, más tarde</td></tr>
+          <tr><td>Industria y logística</td><td>Problemas de optimización claros</td><td>Problemas heterogéneos, poca repetibilidad inicial</td><td>Canal posterior</td></tr>
+          <tr><td>Universidades</td><td>Acceso a talento</td><td>Bajo presupuesto; son oferta, no demanda</td><td>Socio, no cliente inicial</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <!-- ================= 5 ================= -->
+  <section id="s5" aria-labelledby="h5x">
+    <span class="kicker">05 · Producto y arquitectura</span>
+    <h2 id="h5x">Un flujo completo, de la pregunta de negocio al expediente verificado</h2>
+    <p class="lead">Los agentes de Kiilonova trabajan con supervisión y evidencia. “Autoevolutivo” significa que el sistema aprende de retroalimentación autorizada, propone mejoras y las compara antes de aprobarlas. Nunca cambia modelos, código o políticas críticas en producción por su cuenta.</p>
+    <h3 class="mt">Flujo de 11 pasos</h3>
+    <ol class="flow">
+      <li><b>INGESTA</b>Documentos, datos tabulares, APIs y descripción del problema, con permisos.</li>
+      <li><b>NORMALIZACIÓN</b>Entidades, unidades, fechas, fuentes, calidad y faltantes.</li>
+      <li><b>INTERPRETACIÓN</b>Petición → objetivos, restricciones y criterios de éxito.</li>
+      <li><b>DESCOMPOSICIÓN</b>Subtareas asignadas a agentes especializados.</li>
+      <li><b>DESCUBRIMIENTO</b>Métodos, investigadores, herramientas y evidencia pertinente.</li>
+      <li><b>FORMULACIÓN</b>Modelo estadístico, actuarial, de optimización, simulación o reglas.</li>
+      <li><b>EXPERIMENTACIÓN</b>Sandbox, datos históricos autorizados y simulaciones.</li>
+      <li><b>VERIFICACIÓN</b>Benchmarks, pruebas unitarias, robustez y revisión experta.</li>
+      <li><b>GOBERNANZA</b>Versiones, fuentes, permisos, decisiones, límites y aprobaciones.</li>
+      <li><b>ENTREGA</b>Resultado, explicación, incertidumbre, límites, coste y siguiente paso.</li>
+      <li><b>RETROALIMENTACIÓN</b>Resultado real del proyecto; mejoras propuestas para evaluación.</li>
+    </ol>
+
+    <h3 class="mt">13 agentes especializados <span class="t t-h">HECHO: todos en DISEÑO</span></h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>ID</th><th>Agente</th><th>Hace</th><th>Salida</th><th>Estado</th></tr></thead>
+      <tbody>
+        <tr><td class="n">AG-01</td><td>Intake &amp; Problem Framing</td><td>Traduce la petición a objetivo, restricciones y criterio de éxito</td><td>Ficha del problema</td><td>Diseño</td></tr>
+        <tr><td class="n">AG-02</td><td>Document and Data Interpreter</td><td>Lee documentos y tablas; perfila calidad</td><td>Informe de datos</td><td>Diseño</td></tr>
+        <tr><td class="n">AG-03</td><td>Academic Knowledge Mapper</td><td>Estructura tesis, artículos y métodos en un grafo</td><td>Nodos método–problema</td><td>Diseño</td></tr>
+        <tr><td class="n">AG-04</td><td>Researcher Matching</td><td>Propone especialistas con consentimiento</td><td>Lista corta justificada</td><td>Diseño</td></tr>
+        <tr><td class="n">AG-05</td><td>Mathematical Method Selector</td><td>Compara métodos candidatos y sus supuestos</td><td>Plan de experimentación</td><td>Diseño</td></tr>
+        <tr><td class="n">AG-06</td><td>Actuarial Risk Analyst</td><td>Frecuencia-severidad, GLM, credibilidad, reservas</td><td>Modelos y benchmark</td><td>Diseño</td></tr>
+        <tr><td class="n">AG-07</td><td>Market and Portfolio Risk Analyst</td><td>Volatilidad, VaR/ES, estrés, optimización</td><td>Informe de riesgo</td><td>Diseño</td></tr>
+        <tr><td class="n">AG-08</td><td>Digital Asset Risk Analyst</td><td>Liquidez, contraparte, stablecoins, anomalías</td><td>Monitor y alertas</td><td>Diseño</td></tr>
+        <tr><td class="n">AG-09</td><td>Optimization and Simulation</td><td>Monte Carlo, optimización, eventos discretos</td><td>Escenarios reproducibles</td><td>Diseño</td></tr>
+        <tr><td class="n">AG-10</td><td>Model Validation</td><td>Fuera de muestra, robustez, sensibilidad, sobreajuste</td><td>Informe de validación</td><td>Diseño</td></tr>
+        <tr><td class="n">AG-11</td><td>Compliance and Governance</td><td>Permisos, linaje, aprobaciones, límites</td><td>Registro auditable</td><td>Diseño</td></tr>
+        <tr><td class="n">AG-12</td><td>Commercial Opportunity Scoring</td><td>Estima valor, coste y comprador potencial</td><td>Puntuación con supuestos</td><td>Diseño</td></tr>
+        <tr><td class="n">AG-13</td><td>Delivery and Evidence Manager</td><td>Ensambla el expediente final</td><td>Expediente técnico-comercial</td><td>Diseño</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note mt">La arquitectura admite más agentes. Cualquier ampliación (por ejemplo, a 33) se etiqueta como roadmap hasta que cada agente tenga función implementada, pruebas y evidencia.</p>
+
+    <div class="grid g3 mt">
+      <div class="card">
+        <h4>Tecnología</h4>
+        <ul>
+          <li><strong>Rust:</strong> servicios de alto rendimiento, concurrencia y seguridad de memoria.</li>
+          <li><strong>Python:</strong> investigación, análisis y prototipos.</li>
+          <li><strong>C++:</strong> solo con justificación técnica y bibliotecas científicas pertinentes.</li>
+          <li><strong>ROOT:</strong> framework científico de análisis de datos basado principalmente en C++ (no es un lenguaje); solo si el caso lo pide.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Datos y seguridad</h4>
+        <ul>
+          <li>APIs, bases de datos, colas y almacenamiento con control de acceso por rol.</li>
+          <li>Datos del cliente aislados por inquilino; despliegue en su nube si lo exige.</li>
+          <li>Registro inmutable de versiones, fuentes y aprobaciones.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Rendimiento: solo medido</h4>
+        <p>No se publica ninguna latencia sin medición reproducible: hardware, condiciones, dataset y comparación. Hoy no hay benchmarks. <span class="t t-h">HECHO</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 6 ================= -->
+  <section id="s6" aria-labelledby="h6x">
+    <span class="kicker">06 · Tres motores</span>
+    <h2 id="h6x">Research-to-Market, Quant/Risk y Digital Assets</h2>
+    <p class="lead">Se construyen en ese orden de evidencia, no en paralelo. El MVP combina A y B para el primer ICP.</p>
+    <div class="grid g3">
+      <div class="card engine">
+        <span class="tag">MOTOR A</span>
+        <h3>Academic Intelligence / Research-to-Market</h3>
+        <ul>
+          <li>Interpreta perfiles, tesis, artículos y líneas de investigación.</li>
+          <li>Grafo entre investigadores, métodos, problemas, industrias y oportunidades.</li>
+          <li>Puentes entre disciplinas: EDOs, optimización, estadística o física matemática aplicadas a energía, manufactura, logística o finanzas.</li>
+          <li>Matching con retos, convocatorias, laboratorios, becas, proyectos y empleos.</li>
+        </ul>
+        <div class="callout"><p>Similitud semántica no es evidencia. El motor genera hipótesis y pide validación técnica y comercial.</p></div>
+      </div>
+      <div class="card engine">
+        <span class="tag">MOTOR B</span>
+        <h3>Quant, Risk &amp; Actuarial Intelligence</h3>
+        <ul>
+          <li>Frecuencia y severidad, reservas, tarificación, capital y estrés.</li>
+          <li>Riesgo de crédito, contraparte, liquidez, mercado y concentración.</li>
+          <li>Portafolios, volatilidad, correlación, colas y eventos extremos.</li>
+          <li>Anomalías, fraude, cambios de régimen, coberturas cambiarias.</li>
+          <li>Validación, monitoreo y documentación de modelos.</li>
+        </ul>
+        <p class="note">Métodos según el caso: procesos estocásticos, EDE, Markov y cambio de régimen, valores extremos, bayesiana, optimización convexa y no convexa, control óptimo, Monte Carlo y cuasi-Monte Carlo, teoría de juegos, supervivencia y credibilidad, redes, ML con evaluación fuera de muestra.</p>
+      </div>
+      <div class="card engine">
+        <span class="tag">MOTOR C</span>
+        <h3>Digital Assets &amp; Crypto Risk Intelligence</h3>
+        <ul>
+          <li>Liquidez, profundidad, spreads y slippage.</li>
+          <li>Contraparte, exchange, custodia, concentración, stablecoins y puentes.</li>
+          <li>Anomalías, estrés, volatilidad, correlación y drawdown.</li>
+          <li>Calidad y procedencia de datos on-chain y off-chain.</li>
+          <li>Backtesting reproducible sin look-ahead, survivorship ni leakage; paper trading antes de cualquier ejecución.</li>
+        </ul>
+        <div class="table-wrap"><table>
+          <tbody>
+            <tr><td>a) Analítica y decisión</td><td>Permitido</td></tr>
+            <tr><td>b) Recomendación revisada por profesional</td><td>Con revisión</td></tr>
+            <tr><td>c) Ejecución automatizada</td><td>Bloqueado sin licencia, controles y pruebas</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 7 ================= -->
+  <section id="s7" aria-labelledby="h7x">
+    <span class="kicker">07 · Aplicaciones por mercado</span>
+    <h2 id="h7x">Cómo se aplican las matemáticas a cada comprador</h2>
+    <div class="grid g2">
+      <div class="card">
+        <div class="head"><h3>A · Actuaría y aseguradoras</h3><span class="t t-o">PRIMER ICP</span></div>
+        <p><strong>Dolor:</strong> tarificación inadecuada, volatilidad de siniestros, reservas insuficientes, fraude, concentración, exposición catastrófica.</p>
+        <p><strong>Métodos:</strong> frecuencia-severidad, GLM y credibilidad, supervivencia, valores extremos, Monte Carlo, bayesiana, reservas y capital bajo escenarios, anomalías.</p>
+        <p><strong>Producto:</strong> “Actuarial Risk Workbench”: laboratorio de análisis, validación, escenarios y documentación de modelos.</p>
+        <p><strong>Entregables:</strong> datos y calidad, supuestos, modelo y benchmark, validación fuera de muestra, sensibilidad e intervalos, límites y revisión actuarial.</p>
+        <p class="note">No se promete reducción de siniestralidad ni precisión sin evidencia.</p>
+      </div>
+      <div class="card">
+        <h3>B · Fondos de inversión y de cobertura</h3>
+        <p><strong>Dolor:</strong> mercado, volatilidad, liquidez, correlación inestable, concentración, drawdowns, contraparte, coste de ejecución, calidad de datos.</p>
+        <p><strong>Métodos:</strong> optimización con restricciones, volatilidad y correlación, VaR y Expected Shortfall (con advertencias sobre colas), estrés histórico e hipotético, cambio de régimen, optimización robusta, liquidez y coste de transacción.</p>
+        <p><strong>Producto:</strong> “Quant Risk Intelligence”: diagnóstico, simulación, validación y monitoreo.</p>
+        <p><strong>Cada modelo incluye:</strong> linaje de datos, hipótesis, ventana, backtest sin información futura, benchmarks, costes y slippage, resultados fuera de muestra, riesgo de sobreajuste, revisión humana y aprobación del cliente.</p>
+        <p class="note">No se garantiza alfa ni rendimiento. Se vende control y mejor información de decisión.</p>
+      </div>
+      <div class="card">
+        <h3>C · Criptoactivos y activos digitales</h3>
+        <p><strong>Dolor:</strong> volatilidad, liquidez fragmentada, contraparte, custodia, stablecoins, concentración, fallos operativos.</p>
+        <p><strong>Soluciones:</strong> monitor de liquidez y spreads, contraparte y concentración, estrés, volatilidad y correlación, exposición a stablecoins, anomalías on/off-chain, alertas, simulación de coberturas, paper trading y backtesting.</p>
+        <p><strong>Producto:</strong> “Digital Asset Risk Monitor”.</p>
+        <p class="note">Sin custodia, ejecución ni asesoramiento regulado sin revisar licencias, jurisdicciones, controles y socios. <span class="t t-r">RIESGO</span></p>
+      </div>
+      <div class="card">
+        <h3>D · Industria y logística</h3>
+        <p><strong>Dolor:</strong> planificación, inventarios, asignación de recursos, rutas, empaquetamiento, calidad, energía, mantenimiento.</p>
+        <p><strong>Métodos:</strong> investigación de operaciones, programación lineal y entera, optimización combinatoria, heurísticas y metaheurísticas, colas, procesos estocásticos, control óptimo, simulación de eventos discretos.</p>
+        <p><strong>Producto:</strong> “Industrial Math Exchange”: conecta problemas operativos con métodos, investigadores y soluciones verificadas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 8 ================= -->
+  <section id="s8" aria-labelledby="h8x">
+    <span class="kicker">08 · Recorrido del fundador</span>
+    <h2 id="h8x">La escalera: quince peldaños, sin saltos</h2>
+    <p class="lead">Fiel a la secuencia de la imagen de referencia. Las cifras de ARR (ingresos recurrentes anuales) son hitos de referencia de la imagen en USD, no resultados existentes. Hoy estamos en el peldaño 01, sin evidencia registrada todavía.</p>
+
+    <div class="journey">
+      <aside class="ladder-mini" aria-label="Escalera resumida">
+        <h4>Se sube de abajo arriba</h4>
+        <ol>
+          <li><a href="#e01" class="here"><span class="dot">01</span>IDEA</a></li>
+          <li><a href="#e02"><span class="dot">02</span>PRODUCTO</a></li>
+          <li><a href="#e03" class="dist"><span class="dot">03</span>DISTRIBUCIÓN</a></li>
+          <li><a href="#e04" class="money"><span class="dot">04</span>$1K ARR</a></li>
+          <li><a href="#e05"><span class="dot">05</span>PRIMERA CONTRATACIÓN</a></li>
+          <li><a href="#e06"><span class="dot">06</span>FUNDRAISING</a></li>
+          <li><a href="#e07" class="money"><span class="dot">07</span>$10K ARR</a></li>
+          <li><a href="#e08"><span class="dot">08</span>AJUSTE PRODUCTO-MERCADO</a></li>
+          <li><a href="#e09" class="dist"><span class="dot">09</span>DISTRIBUCIÓN</a></li>
+          <li><a href="#e10" class="money"><span class="dot">10</span>$100K ARR</a></li>
+          <li><a href="#e11"><span class="dot">11</span>EL EQUIPO CRECE</a></li>
+          <li><a href="#e12"><span class="dot">12</span>INGRESOS EMPRESARIALES</a></li>
+          <li><a href="#e13"><span class="dot">13</span>CONSEJO DIRECTIVO</a></li>
+          <li><a href="#e14"><span class="dot">14</span>MÁS CONTRATACIONES</a></li>
+          <li><a href="#e15" class="dist"><span class="dot">15</span>DISTRIBUCIÓN</a></li>
+        </ol>
+        <p class="foot">Azul: distribución (se repite tres veces). Negro: hitos de ARR. Punto resaltado: peldaño actual.</p>
+      </aside>
+
+      <div class="stages">
+        <article class="stage" id="e01">
+          <div class="rung">01</div>
+          <div class="body">
+            <header><h3>IDEA</h3><span class="t t-o">OBJETIVO</span><span class="state">Estado: en curso · sin evidencia aún</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>Demostrar que existe un problema frecuente, urgente y con presupuesto en aseguradoras de daños medianas.</dd>
+              <dt>Acciones</dt><dd><ul><li>No atacar todos los sectores a la vez.</li><li>Entrevistar 10–15 compradores, usuarios y expertos.</li><li>Mapear proceso actual, coste, errores, demora y consecuencias.</li><li>Elegir un problema estrecho y medible.</li></ul></dd>
+              <dt>Entregable</dt><dd>Tesis de una página: ICP, comprador, problema, solución, alternativa actual y métrica de valor.</dd>
+              <dt>Métrica</dt><dd>Entrevistas completadas; % que confirma el mismo dolor; nº que pide propuesta.</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">Al menos un problema repetido y varios compradores que confirmen que vale la pena resolverlo.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="stage" id="e02">
+          <div class="rung">02</div>
+          <div class="body">
+            <header><h3>PRODUCTO</h3><span class="t t-o">OBJETIVO</span><span class="state">Estado: no iniciado</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>Un MVP (producto mínimo viable) que resuelva un flujo completo: Research-to-Market + Quant/Risk Discovery. No una colección de pantallas.</dd>
+              <dt>Acciones</dt><dd><ul><li>El cliente introduce un problema; el sistema lo clasifica.</li><li>Los agentes proponen enfoques matemáticos y capacidades.</li><li>Propuesta técnica con hipótesis, datos requeridos y pruebas.</li><li>Un experto revisa y aprueba; se entrega informe y prueba de concepto.</li></ul></dd>
+              <dt>Entregable</dt><dd>Demo funcional, caso de uso, arquitectura, seguridad básica, registro de evidencia y propuesta comercial.</dd>
+              <dt>Métrica</dt><dd>Casos completados de principio a fin; % aprobado por el experto sin rehacer.</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">Un caso completo con datos sintéticos o autorizados y revisión experta firmada. Sin plataforma universal.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="stage dist" id="e03">
+          <div class="rung">03</div>
+          <div class="body">
+            <header><h3>DISTRIBUCIÓN · primer ciclo</h3><span class="t t-o">OBJETIVO</span><span class="state">Estado: no iniciado</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>Encontrar repetidamente al comprador adecuado y conseguir que pruebe y pague. No es publicar en redes.</dd>
+              <dt>Acciones</dt><dd><ul><li>Reuniones con compradores reales del ICP.</li><li>Relaciones académicas e institucionales solo con autorización.</li><li>Demostraciones de problemas resueltos, no promesas.</li><li>Venta directa B2B; ofrecer piloto pagado.</li></ul></dd>
+              <dt>Entregable</dt><dd>Pipeline documentado y al menos una propuesta de piloto enviada.</dd>
+              <dt>Métrica</dt><dd>Contactos cualificados, reuniones, oportunidades, propuestas, pilotos, conversión por etapa, duración del ciclo.</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">Un piloto pagado firmado, o evidencia explícita de por qué no se cerró.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="stage money" id="e04">
+          <div class="rung">04</div>
+          <div class="body">
+            <header><h3>$1.000 USD ARR</h3><span class="t t-o">HITO DE REFERENCIA</span><span class="state">Estado: no alcanzado</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>Primer ingreso recurrente real. 1.000 USD ARR ≈ 83,33 USD MRR (ingresos recurrentes mensuales), si es estable.</dd>
+              <dt>Acciones</dt><dd><ul><li>Registrar el primer contrato recurrente (por ejemplo, monitoreo del modelo validado).</li><li>Separar suscripción de consultoría y proyectos únicos.</li><li>Documentar quién paga, por qué y qué resultado obtiene.</li></ul></dd>
+              <dt>Entregable</dt><dd>Primer ingreso recurrente verificable y un cliente que usa el producto.</dd>
+              <dt>Métrica</dt><dd>MRR facturado y cobrado; uso activo del cliente.</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">Factura recurrente cobrada. Cartas de intención, demos gratuitas y proyectos únicos no cuentan como ARR.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="stage" id="e05">
+          <div class="rung">05</div>
+          <div class="body">
+            <header><h3>PRIMERA CONTRATACIÓN</h3><span class="t t-o">OBJETIVO</span><span class="state">Estado: no iniciado</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>Contratar solo una función que desbloquee ventas, entrega o fiabilidad.</dd>
+              <dt>Acciones</dt><dd><ul><li>Elegir entre: ingeniero de producto/backend, especialista cuantitativo o actuarial, o responsable de implementación y éxito del cliente.</li><li>Definir responsabilidades, coste total y resultado esperado.</li></ul></dd>
+              <dt>Entregable</dt><dd>Descripción del rol con objetivos a 90 días y presupuesto aprobado.</dd>
+              <dt>Métrica</dt><dd>Cuello de botella liberado (por ejemplo, días de entrega por expediente).</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">La contratación mejora un indicador medible. Ningún equipo grande por prestigio.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="stage" id="e06">
+          <div class="rung">06</div>
+          <div class="body">
+            <header><h3>FUNDRAISING · levantamiento de capital</h3><span class="t t-o">OBJETIVO</span><span class="state">Estado: no iniciado</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>Capital para acelerar una máquina que ya muestra señales, no para esconder falta de demanda.</dd>
+              <dt>Acciones</dt><dd><ul><li>Preparar: problema, producto y demo, clientes, pagos, renovaciones y pipeline.</li><li>MRR, ARR, crecimiento, churn (cancelación) y retención.</li><li>Margen bruto, coste de entrega; CAC, LTV y payback solo con datos suficientes.</li><li>Uso de fondos por hitos; riesgos; cap table, PI y acuerdos entre fundadores.</li></ul></dd>
+              <dt>Entregable</dt><dd>Data room con métricas trazables y plan de uso por hitos (ver sección 16).</dd>
+              <dt>Métrica</dt><dd>Reuniones con inversores del sector; term sheets; dilución resultante.</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">Ninguna valoración ni monto se presenta como hecho; cualquier cifra es escenario negociado con evidencia.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="stage money" id="e07">
+          <div class="rung">07</div>
+          <div class="body">
+            <header><h3>$10.000 USD ARR</h3><span class="t t-o">HITO DE REFERENCIA</span><span class="state">Estado: no alcanzado</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>10.000 USD ARR ≈ 833,33 USD MRR con ingresos confirmados como recurrentes.</dd>
+              <dt>Acciones</dt><dd><ul><li>Identificar el caso de uso que más retiene.</li><li>Medir tiempo hasta el primer valor.</li><li>Reducir personalización innecesaria.</li><li>Convertir entregas repetidas en funcionalidades.</li></ul></dd>
+              <dt>Entregable</dt><dd>Varias cuentas recurrentes y un módulo estandarizado del Workbench.</dd>
+              <dt>Métrica</dt><dd>MRR, nº de cuentas, tiempo hasta primer valor, horas de entrega por cuenta.</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">Varios pagos recurrentes o una combinación de contratos que demuestre repetibilidad.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="stage" id="e08">
+          <div class="rung">08</div>
+          <div class="body">
+            <header><h3>AJUSTE PRODUCTO-MERCADO (PMF)</h3><span class="t t-o">OBJETIVO</span><span class="state">Estado: no demostrado</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>Señales de PMF reales, no que guste la demo.</dd>
+              <dt>Acciones</dt><dd><ul><li>Verificar: el mismo tipo de comprador compra repetidamente; resuelve un dolor prioritario.</li><li>Uso sin empuje constante del fundador; renuevan, amplían o recomiendan.</li><li>Entrevistas de pérdida y de renovación.</li><li>Métricas por segmento y cohorte.</li></ul></dd>
+              <dt>Entregable</dt><dd>Informe de PMF por cohorte con evidencia de renovación y expansión.</dd>
+              <dt>Métrica</dt><dd>Retención por cohorte, renovaciones, expansión, valor percibido frente a coste.</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">Si no hay señales: ajustar ICP, problema, producto o precio antes de escalar.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="stage dist" id="e09">
+          <div class="rung">09</div>
+          <div class="body">
+            <header><h3>DISTRIBUCIÓN · segundo ciclo</h3><span class="t t-o">OBJETIVO</span><span class="state">Estado: no iniciado</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>Proceso comercial repetible y canales que no dependan solo del fundador.</dd>
+              <dt>Acciones</dt><dd><ul><li>Casos de estudio autorizados.</li><li>Canales con universidades, aseguradoras, firmas de inversión, consultoras y socios tecnológicos.</li><li>Comisiones y responsabilidades de canal por escrito.</li></ul></dd>
+              <dt>Entregable</dt><dd>Playbook comercial y al menos un canal con acuerdo firmado.</dd>
+              <dt>Métrica</dt><dd>CAC por canal, conversión y ciclo de venta.</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">Un canal genera clientes pagadores. Una alianza institucional no es un cliente ni un ingreso.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="stage money" id="e10">
+          <div class="rung">10</div>
+          <div class="body">
+            <header><h3>$100.000 USD ARR</h3><span class="t t-o">HITO DE REFERENCIA</span><span class="state">Estado: no alcanzado</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>100.000 USD ARR ≈ 8.333,33 USD MRR.</dd>
+              <dt>Acciones</dt><dd><ul><li>Concentrarse en productos y segmentos con mayor retención y margen.</li><li>Estandarizar onboarding, contratos, seguridad, soporte y reportes.</li><li>Pipeline medible; menos proyectos 100 % a medida.</li><li>Demostrar expansión o renovación.</li></ul></dd>
+              <dt>Entregable</dt><dd>Motor comercial repetible y economía unitaria en validación.</dd>
+              <dt>Métrica</dt><dd>NRR (retención neta de ingresos), margen bruto, CAC payback.</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">Renovaciones o expansiones documentadas en más de una cohorte.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="stage" id="e11">
+          <div class="rung">11</div>
+          <div class="body">
+            <header><h3>EL EQUIPO CRECE</h3><span class="t t-o">OBJETIVO</span><span class="state">Estado: no iniciado</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>Ampliar según cuellos de botella reales.</dd>
+              <dt>Acciones</dt><dd><ul><li>Ingeniería de plataforma y datos.</li><li>Investigación cuantitativa y actuarial.</li><li>Validación independiente de modelos.</li><li>Ventas B2B y alianzas; implementación, soporte y seguridad.</li></ul></dd>
+              <dt>Entregable</dt><dd>Organigrama con responsable y objetivos a 90 días por contratación.</dd>
+              <dt>Métrica</dt><dd>Ingreso por empleado; cumplimiento de objetivos a 90 días.</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">Cada contratación tiene responsable y resultado medido.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="stage" id="e12">
+          <div class="rung">12</div>
+          <div class="body">
+            <header><h3>INGRESOS EMPRESARIALES</h3><span class="t t-o">OBJETIVO</span><span class="state">Estado: no iniciado</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>Pasar de pilotos pequeños a contratos institucionales.</dd>
+              <dt>Acciones</dt><dd><ul><li>Licencias empresariales y contratos anuales.</li><li>Implementaciones, integraciones y módulos de riesgo.</li><li>Investigación aplicada y acuerdos con universidades.</li><li>Definir SLA, protección de datos, auditoría, PI, responsabilidad y soporte.</li></ul></dd>
+              <dt>Entregable</dt><dd>Contrato marco empresarial estándar.</dd>
+              <dt>Métrica</dt><dd>ACV (valor anual del contrato), ciclo de venta empresarial.</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">Consultoría no recurrente nunca se llama ARR.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="stage" id="e13">
+          <div class="rung">13</div>
+          <div class="body">
+            <header><h3>CONSEJO DIRECTIVO Y GOBERNANZA</h3><span class="t t-o">OBJETIVO</span><span class="state">Estado: no iniciado</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>Un consejo cuando la complejidad, el capital y la responsabilidad lo justifiquen.</dd>
+              <dt>Acciones</dt><dd><ul><li>Experiencia complementaria: matemáticas aplicadas, finanzas y actuaría, tecnología y ciberseguridad, ventas B2B internacionales, gobierno corporativo.</li><li>Conflictos de interés, decisiones reservadas, reporting y derechos de información.</li><li>Supervisión de modelos.</li></ul></dd>
+              <dt>Entregable</dt><dd>Estatutos y reglamento del consejo.</dd>
+              <dt>Métrica</dt><dd>Reuniones con reporting completo; decisiones documentadas.</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">Gobierno de modelos supervisado por el consejo.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="stage" id="e14">
+          <div class="rung">14</div>
+          <div class="body">
+            <header><h3>MÁS CONTRATACIONES</h3><span class="t t-o">OBJETIVO</span><span class="state">Estado: no iniciado</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>Escalar una operación probada, no aparentar tamaño.</dd>
+              <dt>Acciones</dt><dd><ul><li>Equipos separados: producto e ingeniería; investigación y validación; implementación; ventas y alianzas; riesgo, seguridad y cumplimiento.</li><li>Mantener estándares de documentación y revisión.</li></ul></dd>
+              <dt>Entregable</dt><dd>Plan de contratación ligado a la proyección de ingresos.</dd>
+              <dt>Métrica</dt><dd>Margen bruto estable al crecer; tiempo de onboarding interno.</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">La calidad de entrega no cae al crecer.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="stage dist" id="e15">
+          <div class="rung">15</div>
+          <div class="body">
+            <header><h3>DISTRIBUCIÓN · escala</h3><span class="t t-o">OBJETIVO</span><span class="state">Estado: no iniciado</span></header>
+            <dl>
+              <dt>Objetivo</dt><dd>Expandir a nuevos países solo después de validar el mercado inicial.</dd>
+              <dt>Acciones</dt><dd><ul><li>Adaptar contratos, regulación, idioma, datos y socios locales.</li><li>Usar la red internacional de ICMAM solo de forma autorizada, sin presentarla como aval comercial sin acuerdo.</li><li>Replicar casos con resultados medidos.</li></ul></dd>
+              <dt>Entregable</dt><dd>Plan por país con socio local y caso replicado.</dd>
+              <dt>Métrica</dt><dd>Ingresos por país, canal, producto, retención y margen.</dd>
+              <dt class="gate">Condición para avanzar</dt><dd class="gate">La expansión geográfica no sustituye el PMF.</dd>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 9 ================= -->
+  <section id="s9" aria-labelledby="h9x">
+    <span class="kicker">09 · Roadmap de producto</span>
+    <h2 id="h9x">Cada versión se desbloquea con evidencia, no con fechas</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Versión</th><th>Alcance</th><th>Peldaño</th><th>Se desbloquea cuando</th></tr></thead>
+      <tbody>
+        <tr><td class="n">v0</td><td>Discovery semimanual: intake, clasificación, propuesta matemática, expediente; agentes AG-01, 02, 05, 10, 13</td><td>01–03</td><td>5 entrevistas confirman el problema</td></tr>
+        <tr><td class="n">v1</td><td>Actuarial Risk Workbench: frecuencia-severidad, benchmark, validación fuera de muestra, sensibilidad, expediente</td><td>03–04</td><td>Piloto pagado firmado</td></tr>
+        <tr><td class="n">v2</td><td>Monitoreo recurrente del modelo: deriva, alertas, re-validación periódica</td><td>04–07</td><td>Primer cliente pide continuidad</td></tr>
+        <tr><td class="n">v3</td><td>Research-to-Market: grafo de métodos y especialistas con consentimiento (AG-03, 04)</td><td>07–09</td><td>Entregas repetidas requieren especialistas externos</td></tr>
+        <tr><td class="n">v4</td><td>Quant Risk Intelligence para gestoras: VaR/ES, estrés, liquidez</td><td>09–10</td><td>PMF en aseguradoras y demanda entrante de gestoras</td></tr>
+        <tr><td class="n">v5</td><td>Digital Asset Risk Monitor: solo analítica y paper trading</td><td>10+</td><td>Revisión legal por jurisdicción aprobada</td></tr>
+        <tr><td class="n">v6</td><td>Industrial Math Exchange</td><td>12+</td><td>Canal industrial con casos replicables</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- ================= 10 ================= -->
+  <section id="s10" aria-labelledby="h10x">
+    <span class="kicker">10 · Modelo de negocio y precios a validar</span>
+    <h2 id="h10x">Empezar con un modelo, separar siempre los ingresos</h2>
+    <div class="grid g2">
+      <div class="card">
+        <h4>Secuencia de modelos</h4>
+        <ol>
+          <li><strong>Piloto empresarial pagado</strong> con alcance cerrado. <span class="t t-o">PRIMERO</span></li>
+          <li>Suscripción de monitoreo del modelo validado (ruta a ARR).</li>
+          <li>Licencia anual del Workbench.</li>
+          <li>Módulos especializados de riesgo y actuaría.</li>
+          <li>Integración y despliegue empresarial.</li>
+          <li>Investigación aplicada por contrato.</li>
+          <li>Matching o intermediación de proyectos con reglas transparentes.</li>
+          <li>Licencias institucionales para universidades.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h4>Separación contable de ingresos</h4>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Tipo</th><th>¿Cuenta como ARR?</th></tr></thead>
+          <tbody>
+            <tr><td>Suscripción de software recurrente</td><td><strong>Sí</strong></td></tr>
+            <tr><td>Piloto de alcance cerrado</td><td>No</td></tr>
+            <tr><td>Implementación</td><td>No</td></tr>
+            <tr><td>Servicios profesionales</td><td>No</td></tr>
+            <tr><td>Investigación por contrato</td><td>No</td></tr>
+            <tr><td>Comisiones o intermediación</td><td>No</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+    </div>
+    <div class="card mt">
+      <div class="head"><h4>Paquetes de prueba para validar disposición a pagar</h4><span class="t t-s">SIMULACIÓN</span></div>
+      <p class="note">Rangos hipotéticos para probar en entrevistas. No son precios de mercado ni tarifas ofertadas.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Paquete</th><th>Contenido</th><th>Escenario bajo</th><th>Escenario medio</th><th>Escenario alto</th></tr></thead>
+        <tbody>
+          <tr><td>Piloto de validación (6 semanas)</td><td>1 modelo, 1 línea, expediente y revisión</td><td class="n">USD 8.000</td><td class="n">USD 15.000</td><td class="n">USD 25.000</td></tr>
+          <tr><td>Monitoreo mensual</td><td>Deriva, alertas, re-validación trimestral</td><td class="n">USD 500/mes</td><td class="n">USD 1.000/mes</td><td class="n">USD 2.000/mes</td></tr>
+          <tr><td>Licencia Workbench</td><td>Equipo actuarial, varios modelos</td><td colspan="3">Definir solo tras PMF</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <!-- ================= 11 ================= -->
+  <section id="s11" aria-labelledby="h11x">
+    <span class="kicker">11 · Estrategia de distribución</span>
+    <h2 id="h11x">Distribución es encontrar al comprador una y otra vez</h2>
+    <div class="grid g3">
+      <div class="card">
+        <h4>Ciclo 1 · founder-led</h4>
+        <ul>
+          <li>Lista de cuentas objetivo del ICP en un país.</li>
+          <li>Contacto directo a CRO y actuario jefe; presentaciones cálidas solo autorizadas.</li>
+          <li>Material: demo del caso de la sección 17 con datos sintéticos.</li>
+          <li>Oferta única: piloto de validación de 6 semanas.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Ciclo 2 · repetible</h4>
+        <ul>
+          <li>Casos de estudio autorizados.</li>
+          <li>Consultoras actuariales como canal (no como competidor).</li>
+          <li>Asociaciones profesionales y seminarios técnicos con ICMAM, si se acuerda.</li>
+          <li>Comisiones y responsabilidades de canal por escrito.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Ciclo 3 · escala</h4>
+        <ul>
+          <li>Nuevos países con socio local.</li>
+          <li>Nuevos verticales: gestoras, bancos, industria.</li>
+          <li>Red académica internacional solo con acuerdo.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout warn mt"><p><strong>Regla:</strong> una alianza institucional, un MoU o una carta de intención no es un cliente ni un ingreso. Se reporta en una columna separada.</p></div>
+  </section>
+
+  <!-- ================= 12 ================= -->
+  <section id="s12" aria-labelledby="h12x">
+    <span class="kicker">12 · Métricas</span>
+    <h2 id="h12x">Tablero: hechos, hipótesis, simulaciones, objetivos y riesgos por separado</h2>
+    <div class="truth">
+      <div class="col"><span class="t t-h">HECHOS</span><h4>Verificable hoy</h4><ul><li>Ingresos registrados: ninguno</li><li>Clientes: ninguno</li><li>Pilotos: ninguno</li><li>Agentes operativos: ninguno (13 en diseño)</li><li>Acuerdo con ICMAM: no firmado</li></ul></div>
+      <div class="col"><span class="t t-hy">HIPÓTESIS</span><h4>Por validar</h4><ul><li>Aseguradoras medianas pagan por validación independiente</li><li>La validación es recurrente</li><li>Los agentes reducen horas por expediente</li><li>Hay especialistas dispuestos bajo contrato</li></ul></div>
+      <div class="col"><span class="t t-s">SIMULACIONES</span><h4>Cálculos editables</h4><ul><li>Calculadora de economía unitaria (abajo)</li><li>Monte Carlo de pérdidas (sección 17)</li><li>Paquetes de precio (sección 10)</li></ul></div>
+      <div class="col"><span class="t t-o">OBJETIVOS</span><h4>Metas</h4><ul><li>10–15 entrevistas en 15 días</li><li>1 piloto pagado en 60 días</li><li>Decisión continuar/pivotar en 90 días</li><li>Hitos de la imagen: $1K, $10K, $100K ARR</li></ul></div>
+      <div class="col"><span class="t t-r">RIESGOS</span><h4>Amenazas</h4><ul><li>Ciclo de compra largo</li><li>Acceso a datos</li><li>Uso no autorizado de la marca ICMAM</li><li>Sobreajuste o error de modelo</li></ul></div>
+    </div>
+
+    <div class="tool mt" id="calc-unit">
+      <div class="head"><h3>Calculadora de economía unitaria</h3><span class="t t-s">SIMULACIÓN</span></div>
+      <p class="note">Supuestos editables. CAC = coste de adquisición de cliente. LTV = valor económico estimado de un cliente durante su relación con la empresa. Solo orientativo hasta tener cohortes reales.</p>
+      <form class="controls" id="ue-form" novalidate>
+        <label>Ingreso mensual por cuenta (USD)<input type="number" name="arpa" value="1000" min="1" step="50" inputmode="decimal"></label>
+        <label>Margen bruto (%)<input type="number" name="margen" value="75" min="1" max="100" step="1"></label>
+        <label>Churn mensual (%)<input type="number" name="churn" value="2" min="0.1" max="99" step="0.1"></label>
+        <label>CAC (USD)<input type="number" name="cac" value="12000" min="0" step="500"></label>
+      </form>
+      <div class="kpis" id="ue-out" aria-live="polite"></div>
+      <p class="err" id="ue-err" role="alert"></p>
+      <h4 class="mt">Cuentas necesarias para cada hito de la imagen</h4>
+      <div class="kpis" id="ue-miles"></div>
+    </div>
+
+    <div class="grid g3 mt">
+      <div class="card"><h4>Comerciales</h4><ul><li>Cuentas objetivo del ICP</li><li>Leads cualificados y reuniones</li><li>Conversión por etapa</li><li>Pilotos pagados</li><li>MRR, ARR, crecimiento mensual</li><li>Churn de clientes e ingresos</li><li>Retención por cohorte; NRR con base suficiente</li><li>ACV y tamaño medio de contrato</li><li>CAC por canal; LTV solo con datos</li><li>Payback del CAC; margen bruto</li><li>Coste de implementación; tiempo hasta primer valor</li><li>Renovaciones y expansión</li></ul></div>
+      <div class="card"><h4>Producto</h4><ul><li>Usuarios activos por rol</li><li>Problemas analizados</li><li>Tiempo de resolución</li><li>% de resultados aceptados por expertos</li><li>Falsos positivos y negativos, cuando aplique</li><li>Calidad y trazabilidad de fuentes</li><li>Coste por análisis</li><li>Disponibilidad y latencia medidas</li><li>Incidentes de seguridad</li><li>% de workflows automatizados con aprobación</li></ul></div>
+      <div class="card"><h4>Académicas</h4><ul><li>Investigadores con perfil y consentimiento</li><li>Perfiles verificados</li><li>Problemas publicados</li><li>Matches relevantes revisados</li><li>Proyectos iniciados y completados</li><li>Contratos o empleos generados</li><li>Tiempo de publicación a matching</li></ul><p class="note">El número de perfiles registrados, por sí solo, no mide éxito.</p></div>
+    </div>
+    <div class="card mt">
+      <h4>Señales de PMF que contaremos</h4>
+      <p>Mismo tipo de comprador comprando de nuevo; uso sin empuje del fundador; renovación y expansión; retención por cohorte en mejora; valor percibido claramente superior al coste. Que guste la demo no cuenta.</p>
+    </div>
+  </section>
+
+  <!-- ================= 13 ================= -->
+  <section id="s13" aria-labelledby="h13x">
+    <span class="kicker">13 · Plan de 90 días</span>
+    <h2 id="h13x">Seis sprints, seis entregables, una decisión</h2>
+    <div class="sprints">
+      <div class="sprint"><span class="days">DÍAS 1–15</span><h4>Descubrimiento</h4><ul><li>Confirmar nombre y situación institucional de ICMAM</li><li>10–15 entrevistas en un solo segmento</li><li>Escoger un problema prioritario</li><li>Datos, restricciones y proceso actual</li><li>Un experto que revise el método</li></ul><p class="out"><strong>Entrega:</strong> problema y comprador documentados</p></div>
+      <div class="sprint"><span class="days">DÍAS 16–30</span><h4>Prototipo</h4><ul><li>Flujo de entrada y clasificación</li><li>Agentes de interpretación, matching y propuesta matemática</li><li>Expediente de evidencia</li><li>Datos sintéticos o autorizados</li></ul><p class="out"><strong>Entrega:</strong> demo de un caso de principio a fin</p></div>
+      <div class="sprint"><span class="days">DÍAS 31–45</span><h4>Validación</h4><ul><li>Comparar con el proceso actual</li><li>Medir tiempo, coste, calidad y errores</li><li>Revisión experta</li><li>Corregir fallos</li></ul><p class="out"><strong>Entrega:</strong> informe de validación y límites</p></div>
+      <div class="sprint"><span class="days">DÍAS 46–60</span><h4>Primera venta</h4><ul><li>Presentar a compradores del ICP</li><li>Ofrecer piloto pagado y acotado</li><li>Precio, alcance, entregables y aceptación</li></ul><p class="out"><strong>Entrega:</strong> contrato o evidencia de por qué no se cerró</p></div>
+      <div class="sprint"><span class="days">DÍAS 61–75</span><h4>Entrega</h4><ul><li>Ejecutar piloto</li><li>Medir contra línea base</li><li>Registrar costes y horas</li><li>Autorización para caso de estudio</li></ul><p class="out"><strong>Entrega:</strong> resultado verificable</p></div>
+      <div class="sprint"><span class="days">DÍAS 76–90</span><h4>Decisión</h4><ul><li>¿Pagaría de nuevo?</li><li>¿Otro comprador tiene el mismo problema?</li><li>¿Qué se estandariza?</li><li>¿Qué falta para producción?</li><li>¿Qué canal funcionó?</li></ul><p class="out"><strong>Entrega:</strong> continuar, pivotar o detener; plan de 6 meses</p></div>
+    </div>
+  </section>
+
+  <!-- ================= 14 ================= -->
+  <section id="s14" aria-labelledby="h14x">
+    <span class="kicker">14 · Roles propuestos</span>
+    <h2 id="h14x">Propuesta para conversar, no acuerdo existente</h2>
+    <div class="grid g3">
+      <div class="card dark"><h3>Kiilonova</h3><ul><li>Arquitectura de agentes</li><li>Motor semántico</li><li>Orquestación de tareas</li><li>Integración de datos y herramientas</li><li>Evaluación, evidencia y trazabilidad</li><li>Infraestructura de producto</li></ul></div>
+      <div class="card"><h3>ICMAM</h3><ul><li>Conexión con la comunidad matemática y científica, sujeta a autorización</li><li>Identificación de capacidades académicas</li><li>Colaboración en retos y seminarios</li><li>Investigadores voluntarios o contratados bajo acuerdos claros</li><li>Posible puente con universidades y redes</li></ul></div>
+      <div class="card accent"><h3>Nueva empresa</h3><ul><li>Marca, producto, ventas, contratos y operación</li><li>Equipo y PI definidos por escrito</li><li>Gobierno de datos, seguridad y cumplimiento</li><li>Modelo de ingresos y reparto acordado</li></ul></div>
+    </div>
+    <div class="callout warn mt">
+      <p><strong>No se asume:</strong> que ICMAM aceptó ser socio, que Duván aceptó un cargo, que universidades avalan el proyecto o que investigadores cedieron derechos. Todo se negocia y se documenta.</p>
+    </div>
+    <div class="card mt">
+      <h4>Antes de incorporar a una persona o institución</h4>
+      <div class="grid g2">
+        <ul><li>Contribución, rol, dedicación y autoridad</li><li>PI preexistente y nueva</li><li>Titularidad de código, modelos, datos y documentación</li><li>Consentimiento y permisos de datos</li></ul>
+        <ul><li>Confidencialidad y conflictos de interés</li><li>Vesting y condiciones de salida si hay equity</li><li>Revisión de jurisdicciones y contratos con abogados</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 15 ================= -->
+  <section id="s15" aria-labelledby="h15x">
+    <span class="kicker">15 · Riesgos</span>
+    <h2 id="h15x">Lo que puede matar la empresa y qué hacemos antes</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Tipo</th><th>Riesgo</th><th>Mitigación</th></tr></thead>
+      <tbody>
+        <tr><td><span class="t t-r">TÉCNICO</span></td><td>Modelos sobreajustados o mal especificados; agentes que alucinan métodos</td><td>Validación fuera de muestra, benchmarks, revisión experta obligatoria, gate humano antes de entregar</td></tr>
+        <tr><td><span class="t t-r">TÉCNICO</span></td><td>Fuga o mal uso de datos del cliente</td><td>Aislamiento por cliente, mínimos privilegios, despliegue en su nube, registro de accesos</td></tr>
+        <tr><td><span class="t t-r">COMERCIAL</span></td><td>Ciclos de compra largos en aseguradoras</td><td>Piloto pequeño y cerrado; patrocinador interno; datos sintéticos para empezar</td></tr>
+        <tr><td><span class="t t-r">COMERCIAL</span></td><td>Quedarse en consultoría a medida</td><td>Medir % estandarizado por entrega; precio de monitoreo recurrente desde el piloto</td></tr>
+        <tr><td><span class="t t-r">REGULATORIO</span></td><td>Asesoramiento financiero regulado o ejecución sin licencia (sobre todo cripto)</td><td>Solo analítica; revisión legal por jurisdicción; sin custodia ni ejecución</td></tr>
+        <tr><td><span class="t t-r">REGULATORIO</span></td><td>Protección de datos personales en siniestros</td><td>Anonimización, acuerdos de tratamiento, base legal documentada</td></tr>
+        <tr><td><span class="t t-r">ACADÉMICO</span></td><td>Uso de la marca ICMAM o de investigadores sin consentimiento</td><td>Acuerdos escritos antes de cualquier mención pública</td></tr>
+        <tr><td><span class="t t-r">ACADÉMICO</span></td><td>Conflictos con normas universitarias de dedicación y PI</td><td>Revisar políticas de cada institución; contratos individuales</td></tr>
+        <tr><td><span class="t t-r">PI</span></td><td>Titularidad difusa de código, modelos y métodos</td><td>Cesión de PI a la nueva empresa; registro de PI preexistente; licencias claras</td></tr>
+        <tr><td><span class="t t-r">EJECUCIÓN</span></td><td>Construir plataforma universal antes de vender</td><td>Puertas de avance de la escalera; un ICP y un piloto</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- ================= 16 ================= -->
+  <section id="s16" aria-labelledby="h16x">
+    <span class="kicker">16 · Tesis de fundraising y uso de capital por hitos</span>
+    <h2 id="h16x">Levantar después de las señales, en tramos ligados a evidencia</h2>
+    <p class="lead">No se presenta valoración ni monto solicitado. No existe hoy ninguna valoración. Cualquier cifra futura será un escenario negociado con evidencia. <span class="t t-h">HECHO</span></p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Tramo</th><th>Cuándo</th><th>Uso de fondos</th><th>Evidencia que debe producir</th></tr></thead>
+      <tbody>
+        <tr><td>0 · Recursos propios</td><td>Peldaños 01–04</td><td>Entrevistas, MVP, piloto</td><td>Piloto pagado y primer ARR</td></tr>
+        <tr><td>1 · Pre-semilla</td><td>Tras peldaño 04–05</td><td>Primera contratación, Workbench v1–v2, seguridad básica</td><td>$10K ARR, varias cuentas, tiempo hasta valor medido</td></tr>
+        <tr><td>2 · Semilla</td><td>Tras señales de PMF (08)</td><td>Ventas B2B, validación de modelos, canal, cumplimiento</td><td>Retención por cohorte, CAC por canal, camino a $100K ARR</td></tr>
+        <tr><td>3 · Serie A</td><td>Tras peldaño 10</td><td>Equipo, ingresos empresariales, nuevos verticales y países</td><td>NRR, margen, motor comercial repetible</td></tr>
+      </tbody>
+    </table></div>
+    <div class="card mt"><h4>Data room mínimo</h4><p>Problema y mercado inicial; producto y demo; clientes, pagos, renovaciones y pipeline; MRR, ARR, crecimiento, churn y retención; margen bruto y coste de entrega; CAC, LTV y payback con datos suficientes; uso de fondos por hitos; riesgos; cap table, PI y acuerdos entre fundadores.</p></div>
+  </section>
+
+  <!-- ================= 17 ================= -->
+  <section id="s17" aria-labelledby="h17x">
+    <span class="kicker">17 · Demo de un caso de uso completo</span>
+    <h2 id="h17x">Aseguradora ficticia, datos sintéticos, flujo real de principio a fin</h2>
+    <p class="lead">Recorre los 13 agentes. Todo es <span class="t t-s">SIMULACIÓN</span>: la empresa, los datos y los resultados son inventados para mostrar el método; no describen a ningún cliente. El paso AG-09 ejecuta de verdad un Monte Carlo en tu navegador.</p>
+    <div class="demo" id="demo">
+      <ol class="demo-steps" id="demo-steps"></ol>
+      <div class="demo-panel" id="demo-panel" aria-live="polite"></div>
+    </div>
+
+    <div class="tool mt" id="mc">
+      <div class="head"><h3>AG-09 · Pérdida agregada anual por Monte Carlo</h3><span class="t t-s">SIMULACIÓN</span></div>
+      <p class="note">Frecuencia Poisson(λ) × severidad LogNormal(μ, σ), semilla fija y reproducible. Calcula pérdida media, VaR y TVaR (Expected Shortfall) al 99,5 % y la sensibilidad a σ. Datos sintéticos: ilustra el método, no sirve para tarificar.</p>
+      <form class="controls" id="mc-form" novalidate>
+        <label>λ · siniestros esperados por año<input type="number" name="lambda" value="40" min="0.5" max="1000" step="1"></label>
+        <label>μ · log-severidad media<input type="number" name="mu" value="8.5" min="0" max="15" step="0.1"></label>
+        <label>σ · dispersión log-severidad<input type="number" name="sigma" value="1.2" min="0.05" max="3" step="0.05"></label>
+        <label>Años simulados<input type="number" name="years" value="10000" min="1000" max="20000" step="1000"></label>
+        <label>Semilla<input type="number" name="seed" value="42" min="1" step="1"></label>
+      </form>
+      <div class="btn-row"><button class="btn" type="button" id="mc-run">Ejecutar simulación</button><small id="mc-meta"></small></div>
+      <p class="err" id="mc-err" role="alert"></p>
+      <div class="kpis mt" id="mc-out" aria-live="polite"></div>
+      <div class="hist" id="mc-hist" aria-hidden="true"></div>
+      <div class="hist-legend"><span id="mc-lo"></span><span>Rojo: años en la cola ≥ VaR 99,5 %</span><span id="mc-hi"></span></div>
+    </div>
+  </section>
+
+  <!-- ================= 18 ================= -->
+  <section id="s18" aria-labelledby="h18x">
+    <span class="kicker">18 · Preguntas difíciles de un inversionista</span>
+    <h2 id="h18x">Las que nos harán, con la respuesta honesta de hoy</h2>
+    <details class="q"><summary>¿Por qué no es solo una consultora actuarial con un LLM encima?</summary><div>Hoy no podemos demostrar lo contrario. La diferencia debe probarse con datos: horas por expediente decrecientes, % estandarizado creciente y ARR de monitoreo. Si a los 90 días no hay señal, es consultoría y hay que decidirlo.</div></details>
+    <details class="q"><summary>¿Quién paga y cuánto, con evidencia?</summary><div>Nadie todavía. Los paquetes de la sección 10 son rangos a validar. La primera evidencia aceptable es un piloto pagado.</div></details>
+    <details class="q"><summary>¿Qué tiene ICMAM firmado con ustedes?</summary><div>Nada. Su participación es una propuesta. Sin acuerdo no usaremos su nombre ni su red como aval.</div></details>
+    <details class="q"><summary>¿Cuál es el moat (ventaja defendible)?</summary><div>No “tener IA”. La apuesta es acumular métodos estructurados, validaciones aceptadas, relaciones autorizadas, datos con derechos claros e integraciones. Hoy no existe; se mide por casos repetidos.</div></details>
+    <details class="q"><summary>¿Por qué aseguradoras y no fondos, donde está el dinero?</summary><div>Porque necesitan validar y documentar periódicamente, lo que da recurrencia, y no esperan alfa. Los fondos llegan con PMF y casos medidos.</div></details>
+    <details class="q"><summary>¿Cómo evitan que un agente invente un método o un resultado?</summary><div>Revisión experta obligatoria, benchmarks, pruebas fuera de muestra, registro de fuentes y gate humano antes de cualquier entrega.</div></details>
+    <details class="q"><summary>¿Qué pasa con los datos de siniestros, que son personales?</summary><div>Anonimización, acuerdos de tratamiento, despliegue en la nube del cliente si lo exige y datos sintéticos para empezar.</div></details>
+    <details class="q"><summary>¿Cómo pasan de proyectos a ARR?</summary><div>Cada piloto incluye la propuesta de monitoreo recurrente. Si nadie la compra, el modelo de negocio no está validado.</div></details>
+    <details class="q"><summary>¿Quién es el equipo y quién decide?</summary><div>Por definir en la próxima reunión: roles, dedicación, equity y vesting por escrito.</div></details>
+    <details class="q"><summary>¿Cuánto cuesta entregar un piloto?</summary><div>Se medirá en días 61–75: horas, coste de especialistas, infraestructura. Sin ese dato no hay margen bruto creíble.</div></details>
+    <details class="q"><summary>¿Qué los detiene a los 90 días?</summary><div>Ningún piloto pagado, o un cliente que no pagaría de nuevo y ningún otro comprador con el mismo problema.</div></details>
+    <details class="q"><summary>¿Cuál es el riesgo regulatorio en cripto?</summary><div>Alto. Por eso Motor C es solo analítica, simulación y paper trading, y queda para después de PMF y revisión legal.</div></details>
+  </section>
+
+  <!-- ================= 19 ================= -->
+  <section id="s19" aria-labelledby="h19x">
+    <span class="kicker">19 · Decisiones para la próxima reunión</span>
+    <h2 id="h19x">Diez decisiones, una por línea, con responsable y fecha</h2>
+    <ol class="decisions">
+      <li><strong>Confirmar con ICMAM</strong> su denominación oficial, situación institucional y si acepta conversar una colaboración formal.</li>
+      <li><strong>Aprobar el ICP único:</strong> aseguradoras de daños medianas, en un solo país (elegir cuál).</li>
+      <li><strong>Aprobar el piloto único:</strong> validación independiente y expediente de un modelo de frecuencia-severidad, 6 semanas.</li>
+      <li><strong>Nombre de la empresa:</strong> usar “ICMAM” solo con autorización escrita; si no, elegir marca propia.</li>
+      <li><strong>Roles y dedicación</strong> de cada fundador, incluido si Duván asume algún rol (solo si acepta por escrito).</li>
+      <li><strong>Equity, vesting y PI:</strong> borrador de pacto de fundadores y cesión de PI a la nueva empresa.</li>
+      <li><strong>Experto revisor</strong> del método actuarial para el piloto (con acuerdo y conflicto de interés declarado).</li>
+      <li><strong>Lista de 30 cuentas objetivo</strong> y responsable de agendar 10–15 entrevistas en 15 días.</li>
+      <li><strong>Presupuesto de 90 días</strong> con recursos propios; sin levantar capital antes del peldaño 04.</li>
+      <li><strong>Criterio de parada:</strong> qué evidencia a los 90 días nos hace continuar, pivotar o detener.</li>
+    </ol>
+  </section>
+
+  <!-- ================= Apéndice ================= -->
+  <section id="s20" aria-labelledby="h20x">
+    <span class="kicker">Apéndice · Supuestos y preguntas críticas</span>
+    <h2 id="h20x">Lo que no sabemos y no inventamos</h2>
+    <div class="grid g2">
+      <div class="card"><h4>Supuestos de este documento <span class="t t-hy">HIPÓTESIS</span></h4><ul><li>Kiilonova aporta la capa de agentes; ICMAM, acceso autorizado a talento.</li><li>El primer mercado es un solo país hispanohablante.</li><li>Hay al menos un actuario experto dispuesto a revisar el piloto.</li><li>Los fundadores financian los primeros 90 días.</li></ul></div>
+      <div class="card"><h4>Preguntas críticas</h4><ol><li>¿Cuál es la denominación oficial de ICMAM y quién puede firmar por la organización?</li><li>¿En qué país vende la empresa primero?</li><li>¿Qué capacidades de Kiilonova existen hoy como software probado?</li><li>¿Qué aseguradoras pueden presentarse con autorización?</li><li>¿Qué jurisdicción y estructura legal tendrá la nueva empresa?</li><li>¿Cuánta dedicación real tiene cada fundador?</li></ol></div>
+    </div>
+    <footer class="end">
+      <img src="assets/logo.png" width="26" height="34" alt="">
+      <span>ICMAM · Industrial &amp; Quant Intelligence — documento de trabajo. Ninguna mención implica respaldo de ICMAM, universidades, fondos o investigadores. Cifras en USD: hitos de referencia o simulaciones, no resultados.</span>
+    </footer>
+  </section>
+
+</main>
+</div>
+</body>
+</html>
