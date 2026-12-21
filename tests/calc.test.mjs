@@ -1,4 +1,4 @@
-// Pruebas de calc.js. Ejecutar: node --test tests/
+// Pruebas de calc.js. Ejecutar: node --test tests/*.test.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
